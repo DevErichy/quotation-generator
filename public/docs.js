@@ -98,7 +98,7 @@
           },
         },
         { canvas: [{ type: "line", x1: 0, y1: 0, x2: CW, y2: 0, lineWidth: 0.8, lineColor: GREY }], margin: [0, 6, 0, 8] },
-        { text: "Total: VAT " + d.VAT + " " + amount, bold: true, fontSize: 10.5, alignment: "right", margin: [0, 0, 6, 0] },
+        { text: "Total: VAT " + d.VAT + ": " + amount, bold: true, fontSize: 10.5, alignment: "right", margin: [0, 0, 6, 0] },
         
       ],
       // Notes and signature blocks sit in the page footer (last page only)
