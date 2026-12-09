@@ -175,25 +175,13 @@ const form = $("form");
 const iso = (d) => d.toISOString().slice(0, 10);
 const today = new Date();
 const plus30 = new Date(today.getTime() + 30 * 864e5);
-// const defaults = {
-//   estimateDate: iso(today),
-//   expiresOn: iso(plus30),
-//   scope: [
-    
-//   ].join("\n"),
-//   quantity: [
-//     "Bedrooms: 7", "Kitchen", "Sitting area", "Dinning area", "Lobby area", "Washrooms",
-//     "TV room", "Pantry area", "Gazzebo", "SQ", "Entire compound", "Balconies", "Rooftop",
-//     "Glass roof pergola",
-//   ].join("\n"),
-//   duration: "6 Days",
-//   teamSize: "10 Janitors",
-//   currency: "KES",
-//   amount: 100000,
-//   VAT: "",
-//   notes: "70% payment upon confirmation of the service.\n30% payment upon completion.",
-// };
-// for (const [k, v] of Object.entries(defaults)) $(k).value = v;
+const defaults = {
+  estimateDate: iso(today),
+  expiresOn: iso(plus30),
+  currency: "KES",
+  notes: "70% payment upon confirmation of the service.\n30% payment upon completion."
+};
+for (const [k, v] of Object.entries(defaults)) $(k).value = v;
 
 // Keep expiry at +30 days when the estimate date changes (still editable)
 $("estimateDate").addEventListener("change", (e) => {
