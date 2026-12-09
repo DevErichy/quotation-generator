@@ -67,7 +67,7 @@
         ...header("QUOTATION"),
         {
           columns: [
-            { width: "*", stack: [{ text: "BILL TO: " + d.billTo, bold: true, characterSpacing: 1 }] },
+            { width: "*", stack: [{ text: "BILL TO: " + d.billTo, bold: false, color: GREY, characterSpacing: 1 }] },
             {
               width: 200, alignment: "right", fontSize: 11, lineHeight: 1.4,
               stack: [{ text: [bold("Estimate Date: "), fmtDate(d.estimateDate)] }, { text: [bold("Expires On: "), fmtDate(d.expiresOn)] }],
